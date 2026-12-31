@@ -1,0 +1,296 @@
+{
+  "checked_on": "2026-12-31",
+  "note": "Free plans and prices change often. null means we could not confirm it on an official page.",
+  "servers": [
+    {
+      "name": "Buffer",
+      "server": "https://mcp.buffer.com/mcp",
+      "networks": [
+        "Instagram",
+        "Facebook",
+        "TikTok",
+        "LinkedIn",
+        "YouTube",
+        "X",
+        "Threads",
+        "Pinterest",
+        "Bluesky",
+        "Mastodon",
+        "Google Business"
+      ],
+      "free": "3 channels, 10 scheduled posts per channel at a time",
+      "free_short": "3 channels, 10 queued posts each",
+      "paid": null,
+      "claude_directory": true,
+      "open_source": false,
+      "sources": [
+        "https://buffer.com/mcp",
+        "https://buffer.com/pricing"
+      ]
+    },
+    {
+      "name": "Metricool",
+      "server": "https://ai.metricool.com/mcp",
+      "networks": [
+        "Instagram",
+        "Facebook",
+        "TikTok",
+        "LinkedIn",
+        "YouTube",
+        "X",
+        "Threads",
+        "Pinterest",
+        "Bluesky",
+        "Google Business",
+        "Twitch"
+      ],
+      "free": "1 brand, 20 scheduled posts a month, 30 days of analytics, no LinkedIn and no X",
+      "free_short": "20 posts a month, no LinkedIn or X",
+      "paid": null,
+      "claude_directory": true,
+      "open_source": false,
+      "sources": [
+        "https://metricool.com/metricool-mcp/",
+        "https://help.metricool.com/mcp-limits-and-plan-requirements-h72jg",
+        "https://metricool.com/pricing/"
+      ]
+    },
+    {
+      "name": "Pallyy",
+      "server": "https://app.pallyy.com/mcp",
+      "networks": [
+        "Instagram",
+        "Facebook",
+        "TikTok",
+        "LinkedIn",
+        "YouTube",
+        "X",
+        "Threads",
+        "Pinterest",
+        "Bluesky",
+        "Google Business"
+      ],
+      "free": "1 social set, 15 scheduled posts a month, images only",
+      "free_short": "15 posts a month, images only",
+      "paid": null,
+      "claude_directory": true,
+      "open_source": false,
+      "sources": [
+        "https://pallyy.com/features/mcp",
+        "https://pallyy.com/pricing"
+      ]
+    },
+    {
+      "name": "Warmr",
+      "server": "https://warmr.pt-pro.ch/app/mcp",
+      "networks": [
+        "Instagram",
+        "TikTok",
+        "LinkedIn",
+        "YouTube"
+      ],
+      "free": "12 posts a month on each network, 1 account per network",
+      "free_short": "12 posts a month per network",
+      "paid": null,
+      "claude_directory": true,
+      "open_source": false,
+      "ours": true,
+      "sources": [
+        "https://warmr.pt-pro.ch/en/ai-assistant",
+        "https://warmr.pt-pro.ch/en/pricing"
+      ]
+    },
+    {
+      "name": "Postproxy",
+      "server": "https://mcp.postproxy.dev/mcp",
+      "networks": [
+        "Instagram",
+        "Facebook",
+        "TikTok",
+        "LinkedIn",
+        "YouTube",
+        "X",
+        "Threads",
+        "Pinterest",
+        "Bluesky",
+        "Google Business",
+        "Telegram"
+      ],
+      "free": "10 posts a month",
+      "free_short": "10 posts a month",
+      "paid": "from $17 a month",
+      "claude_directory": true,
+      "open_source": false,
+      "sources": [
+        "https://postproxy.dev/mcp/"
+      ]
+    },
+    {
+      "name": "PostSyncer",
+      "server": "https://postsyncer.com/mcp",
+      "networks": [
+        "Instagram",
+        "Facebook",
+        "TikTok",
+        "LinkedIn",
+        "YouTube",
+        "X",
+        "Threads",
+        "Pinterest",
+        "Bluesky",
+        "Mastodon",
+        "Google Business",
+        "Telegram"
+      ],
+      "free": "2 accounts, 10 posts a month",
+      "free_short": "2 accounts, 10 posts a month",
+      "paid": null,
+      "claude_directory": true,
+      "open_source": false,
+      "sources": [
+        "https://postsyncer.com/ai-mcp"
+      ]
+    },
+    {
+      "name": "RepeatPost",
+      "server": "https://api.repeatpost.com/mcp",
+      "networks": null,
+      "free": "3 channels, 10 scheduled posts per channel",
+      "free_short": "3 channels, 10 queued posts each",
+      "paid": null,
+      "claude_directory": null,
+      "open_source": false,
+      "sources": [
+        "https://www.repeatpost.com/mcp",
+        "https://www.repeatpost.com/pricing"
+      ]
+    },
+    {
+      "name": "Socialync",
+      "server": "https://mcp.socialync.io/mcp",
+      "networks": [
+        "Instagram",
+        "Facebook",
+        "TikTok",
+        "LinkedIn",
+        "YouTube",
+        "X",
+        "Threads",
+        "Pinterest",
+        "Bluesky"
+      ],
+      "free": "3 posts a month, no X",
+      "free_short": "3 posts a month, no X",
+      "paid": "from $20 a month",
+      "claude_directory": true,
+      "open_source": false,
+      "sources": [
+        "https://www.socialync.io/go/github"
+      ]
+    },
+    {
+      "name": "Postiz",
+      "server": "https://mcp.postiz.com/mcp-oauth-dynamic",
+      "networks": [
+        "Instagram",
+        "Facebook",
+        "TikTok",
+        "LinkedIn",
+        "YouTube",
+        "X",
+        "Threads",
+        "Pinterest",
+        "Bluesky",
+        "Mastodon",
+        "Telegram",
+        "Reddit",
+        "Twitch"
+      ],
+      "free": "Free if you host it yourself (AGPL-3.0). Hosted: 7-day trial",
+      "free_short": "Self-hosted, or 7-day trial",
+      "paid": "hosted from $29 a month",
+      "claude_directory": true,
+      "open_source": true,
+      "sources": [
+        "https://docs.postiz.com/mcp/introduction",
+        "https://postiz.com/pricing",
+        "https://github.com/gitroomhq/postiz-app"
+      ]
+    },
+    {
+      "name": "PostEverywhere",
+      "server": "https://mcp.posteverywhere.ai",
+      "networks": [
+        "Instagram",
+        "Facebook",
+        "TikTok",
+        "LinkedIn",
+        "YouTube",
+        "X",
+        "Threads",
+        "Pinterest",
+        "Bluesky",
+        "Telegram"
+      ],
+      "free": null,
+      "free_short": "No, 7-day trial",
+      "paid": "from $9 a month",
+      "claude_directory": true,
+      "open_source": false,
+      "sources": [
+        "https://posteverywhere.ai/mcp.md"
+      ]
+    },
+    {
+      "name": "Blotato",
+      "server": "https://mcp.blotato.com/mcp",
+      "networks": [
+        "Instagram",
+        "Facebook",
+        "TikTok",
+        "LinkedIn",
+        "YouTube",
+        "X",
+        "Threads",
+        "Pinterest",
+        "Bluesky"
+      ],
+      "free": null,
+      "free_short": "No, 7-day trial with a card",
+      "paid": "from $29 a month",
+      "claude_directory": true,
+      "open_source": false,
+      "sources": [
+        "https://www.blotato.com/mcp"
+      ]
+    },
+    {
+      "name": "Publer",
+      "server": "https://mcp.publer.com",
+      "networks": [
+        "Instagram",
+        "Facebook",
+        "TikTok",
+        "LinkedIn",
+        "YouTube",
+        "X",
+        "Threads",
+        "Pinterest",
+        "Bluesky",
+        "Mastodon",
+        "Google Business",
+        "Telegram"
+      ],
+      "free": null,
+      "free_short": "No, MCP needs a paid plan ⚠️",
+      "paid": null,
+      "claude_directory": true,
+      "open_source": false,
+      "note": "Publer's own pages disagree on the plan: the help centre says Enterprise, a blog post says Business.",
+      "sources": [
+        "https://publer.com/help/en/article/how-to-set-up-and-use-publers-mcp-server-14orlq0/",
+        "https://publer.com/blog/en/publer-mcp/"
+      ]
+    }
+  ]
+}
