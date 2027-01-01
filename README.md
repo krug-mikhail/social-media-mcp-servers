@@ -1,19 +1,20 @@
 # Social media MCP servers
 
-Which hosted MCP servers let Claude, ChatGPT, Cursor or another assistant **schedule and publish posts** on Instagram, TikTok, LinkedIn, YouTube and the rest, and what each one gives you for free. Taken from the vendors' own pages, checked on **31 December 2026**.
+Which hosted MCP servers let Claude, ChatGPT, Cursor or another assistant **schedule and publish posts** on Instagram, TikTok, LinkedIn, YouTube and the rest, and what each one gives you for free. Taken from the vendors' own pages, checked on **31 December 2026 and 1 January 2027**.
 
 > **Disclosure:** we make one of them, Warmr. It is marked "ours", and its weak points are listed below like everyone else's.
 
 | Server | Free plan with MCP | Networks | Address |
 |---|---|---|---|
 | [Buffer](https://buffer.com/mcp) | 3 channels, 10 queued posts each | 11 | `https://mcp.buffer.com/mcp` |
-| [Metricool](https://metricool.com/metricool-mcp/) | 20 posts a month, no LinkedIn or X | 11 | `https://ai.metricool.com/mcp` |
+| [Metricool](https://metricool.com/metricool-mcp-claude/) | 20 posts a month, no LinkedIn or X | 11 | `https://ai.metricool.com/mcp` |
 | [Pallyy](https://pallyy.com/features/mcp) | 15 posts a month, images only | 10 | `https://app.pallyy.com/mcp` |
 | [Warmr](https://warmr.pt-pro.ch/en/ai-assistant) (ours) | 12 posts a month per network | 4 | `https://warmr.pt-pro.ch/app/mcp` |
 | [Postproxy](https://postproxy.dev/mcp/) | 10 posts a month | 11 | `https://mcp.postproxy.dev/mcp` |
 | [PostSyncer](https://postsyncer.com/ai-mcp) | 2 accounts, 10 posts a month | 12 | `https://postsyncer.com/mcp` |
+| [Upload-Post](https://www.upload-post.com/mcp/) | 10 uploads a month, no TikTok or X | 22 | `https://mcp.upload-post.com/mcp` |
 | [RepeatPost](https://www.repeatpost.com/mcp) | 3 channels, 10 queued posts each | not checked | `https://api.repeatpost.com/mcp` |
-| [Socialync](https://www.socialync.io/go/github) | 3 posts a month, no X | 9 | `https://mcp.socialync.io/mcp` |
+| [Socialync](https://www.socialync.io/features/mcp) | 3 posts a month, no X | 9 | `https://mcp.socialync.io/mcp` |
 | [Postiz](https://docs.postiz.com/mcp/introduction) | Self-hosted, or 7-day trial | 13 | `https://mcp.postiz.com/mcp-oauth-dynamic` |
 | [PostEverywhere](https://posteverywhere.ai/mcp.md) | No, 7-day trial | 10 | `https://mcp.posteverywhere.ai` |
 | [Blotato](https://www.blotato.com/mcp) | No, 7-day trial with a card | 9 | `https://mcp.blotato.com/mcp` |

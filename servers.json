@@ -50,7 +50,7 @@
       "claude_directory": true,
       "open_source": false,
       "sources": [
-        "https://metricool.com/metricool-mcp/",
+        "https://metricool.com/metricool-mcp-claude/",
         "https://help.metricool.com/mcp-limits-and-plan-requirements-h72jg",
         "https://metricool.com/pricing/"
       ]
@@ -152,6 +152,21 @@
       ]
     },
     {
+      "name": "Upload-Post",
+      "server": "https://mcp.upload-post.com/mcp",
+      "networks": null,
+      "networks_count": 22,
+      "free": "10 uploads a month, 2 profiles, no TikTok and no X",
+      "free_short": "10 uploads a month, no TikTok or X",
+      "paid": "from $16 a month, billed annually",
+      "claude_directory": null,
+      "open_source": false,
+      "sources": [
+        "https://www.upload-post.com/mcp/",
+        "https://www.upload-post.com/pricing"
+      ]
+    },
+    {
       "name": "RepeatPost",
       "server": "https://api.repeatpost.com/mcp",
       "networks": null,
@@ -185,7 +200,7 @@
       "claude_directory": true,
       "open_source": false,
       "sources": [
-        "https://www.socialync.io/go/github"
+        "https://www.socialync.io/features/mcp"
       ]
     },
     {
